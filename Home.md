@@ -21,3 +21,5 @@ After 3 concurrent line clears players must play a microgame where they input to
 
 4 The Premise
 Mu's Canvas is a line clearing vs. puzzle game where the goal is to beat your opponent by sending over more lines than they can clear. In order to achieve this clear lines on your side of the board by dropping blocks to the rhythm of the song. The game will have multiple songs and multiple difficulties that will change the rhythm the game follows as well as the speed.
+
+Vs. Tetris x the rhythm system from Crypt of the necrodancer
